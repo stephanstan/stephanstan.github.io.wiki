@@ -5,3 +5,5 @@ Welcome to the stephanstan.github.io wiki!
 * [javascript show file](https://stephanstan.github.io/examples/fileContent/)
 * [javascript testflickr](https://stephanstan.github.io/examples/flickr/testflickr.html)
 * [javascript example justJavascriptJson](https://stephanstan.github.io/example/justJavascriptJson/)
+
+* [w3school.com first javascript](https://stephanstan.github.io/examples/w3schools/firstJavaScript/)
