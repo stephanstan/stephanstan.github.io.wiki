@@ -42,3 +42,8 @@ To start it again, we can execute
 ````
 docker start testneo4j
 ````
+
+we can destroy the old container (after stopping it) using the 
+````
+docker rm testneo4j
+````
