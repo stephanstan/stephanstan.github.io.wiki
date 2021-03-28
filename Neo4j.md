@@ -2,7 +2,7 @@ Create Neo4j instance with docker
 
 [docker-run-neo4j/](https://neo4j.com/developer/docker-run-neo4j/)
 
-`
+````
     docker run \
     --name testneo4j \
     -p7474:7474 -p7687:7687 \
@@ -13,4 +13,4 @@ Create Neo4j instance with docker
     -v $HOME/neo4j/plugins:/plugins \
     --env NEO4J_AUTH=neo4j/test \
     neo4j:latest
-`
+````
