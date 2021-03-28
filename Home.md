@@ -1,5 +1,7 @@
 Welcome to the stephanstan.github.io wiki!
 
+[[
+
 * [javascript alert example](https://stephanstan.github.io/examples/alertexample/)
 * [javascript examples/costCentres](https://stephanstan.github.io/examples/costCentres/index.html)
 * [javascript show file](https://stephanstan.github.io/examples/fileContent/)
