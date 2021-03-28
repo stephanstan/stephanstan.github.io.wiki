@@ -32,3 +32,13 @@ CONTAINER ID   IMAGE          COMMAND                  CREATED        STATUS    
 23605d07e070   neo4j:latest   "/sbin/tini -g -- /d…"   12 hours ago   Up 8 seconds   0.0.0.0:7474->7474/tcp, 7473/tcp, 0.0.0.0:7687->7687/tcp   testneo4j
 C:\workspace
 ````
+
+ we can stop the container (without destroying it) using the command. 
+````
+docker stop testneo4j 
+
+```` 
+To start it again, we can execute 
+````
+docker start testneo4j
+````
