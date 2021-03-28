@@ -47,3 +47,8 @@ we can destroy the old container (after stopping it) using the
 ````
 docker rm testneo4j
 ````
+
+in a browser window and enter the url
+````
+ localhost:7474
+````
