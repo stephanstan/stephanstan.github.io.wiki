@@ -1,6 +1,6 @@
 Welcome to the stephanstan.github.io wiki!
 
-[[
+[Neo4j with docker](https://github.com/stephanstan/stephanstan.github.io/wiki/Neo4j)
 
 * [javascript alert example](https://stephanstan.github.io/examples/alertexample/)
 * [javascript examples/costCentres](https://stephanstan.github.io/examples/costCentres/index.html)
