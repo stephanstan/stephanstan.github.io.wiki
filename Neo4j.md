@@ -25,3 +25,10 @@ docker run --name testneo4j -p7474:7474 -p7687:7687 -d -v $HOME/neo4j/data:/data
 ````
 docker ps
 ````
+
+````
+$ docker ps
+CONTAINER ID   IMAGE          COMMAND                  CREATED        STATUS         PORTS                                                      NAMES
+23605d07e070   neo4j:latest   "/sbin/tini -g -- /d…"   12 hours ago   Up 8 seconds   0.0.0.0:7474->7474/tcp, 7473/tcp, 0.0.0.0:7687->7687/tcp   testneo4j
+C:\workspace
+````
